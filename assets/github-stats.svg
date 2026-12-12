@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="394" viewBox="0 0 800 394" role="img" aria-labelledby="title description">
   <title id="title">GitHub Stats</title>
-  <desc id="description">NekosanQ. General: Year joined: 2021, Followers: 14, Following: 13, Most starred: nekosanq.net, Most forked: —. Repositories · Non-forks / All: Repositories: 13 non-forks, 16 including forks., Stars: 6 non-forks, 6 including forks., Forks: 0 non-forks, 0 including forks., Watchers: 11 non-forks, 11 including forks., Templates: 1 non-forks, 1 including forks., Archived: 0 non-forks, 0 including forks.. Contributions · Past year: Commits: 213, Pull requests: 9, Issues: 5, PR reviews: 0, Contributed to: 6. Language distribution: TypeScript: 76.3%, Python: 14.9%, Kotlin: 4.5%, CSS: 2.9%, JavaScript: 0.9%, Dockerfile: 0.5%, Makefile: 0.1%</desc>
+  <desc id="description">NekosanQ. General: Year joined: 2021, Followers: 14, Following: 13, Most starred: nekosanq.net, Most forked: —. Repositories · Non-forks / All: Repositories: 14 non-forks, 17 including forks., Stars: 7 non-forks, 7 including forks., Forks: 0 non-forks, 0 including forks., Watchers: 11 non-forks, 11 including forks., Templates: 1 non-forks, 1 including forks., Archived: 0 non-forks, 0 including forks.. Contributions · Past year: Commits: 214, Pull requests: 9, Issues: 5, PR reviews: 0, Contributed to: 7. Language distribution: TypeScript: 67.4%, Python: 13.1%, Lua: 11.7%, Kotlin: 4.0%, CSS: 2.6%, JavaScript: 0.8%, Dockerfile: 0.4%, Other: 0.0%</desc>
   <style>
     text { font: 11px Verdana, Geneva, "DejaVu Sans", sans-serif; fill: #e6edf3; }
     .heading { font: 600 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -12,44 +12,48 @@
 <g transform="translate(24 172)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2.2"/><path d="M1.5 14v-1a4.5 4.5 0 0 1 9 0v1M13 4v5M10.5 6.5h5"/></g><text x="48" y="184" class="muted">Following</text><text x="256" y="184" text-anchor="end" class="value">13</text>
 <g transform="translate(24 194)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 1 2.1 4.3 4.8.7-3.5 3.4.8 4.8L8 12l-4.2 2.2.8-4.8L1.1 6l4.8-.7Z"/></g><text x="48" y="206" class="muted">Most starred</text><text x="256" y="206" text-anchor="end" class="value">nekosanq.net</text>
 <g transform="translate(24 216)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4" cy="3" r="1.5"/><circle cx="12" cy="3" r="1.5"/><circle cx="8" cy="13" r="1.5"/><path d="M4 4.5v2a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-2M8 8.5v3"/></g><text x="48" y="228" class="muted">Most forked</text><text x="256" y="228" text-anchor="end" class="value">—</text></g>
-<g id="column-1" aria-label="Repositories"><g transform="translate(284 78)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="1.5" width="10" height="12" rx="1"/><path d="M3 10.5h10M6 13.5v2l2-1 2 1v-2"/></g><text x="308" y="90" class="heading" style="font-size:14px">Repositories</text><text x="464" y="114" text-anchor="end" class="muted">Non-forks</text><text x="516" y="114" text-anchor="end" class="muted">All</text><g transform="translate(284 128)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="1.5" width="10" height="12" rx="1"/><path d="M3 10.5h10M6 13.5v2l2-1 2 1v-2"/></g><text x="308" y="140" class="muted">Repositories</text><text x="464" y="140" text-anchor="end" class="value">13</text><text x="516" y="140" text-anchor="end" class="value">16</text>
-<g transform="translate(284 150)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 1 2.1 4.3 4.8.7-3.5 3.4.8 4.8L8 12l-4.2 2.2.8-4.8L1.1 6l4.8-.7Z"/></g><text x="308" y="162" class="muted">Stars</text><text x="464" y="162" text-anchor="end" class="value">6</text><text x="516" y="162" text-anchor="end" class="value">6</text>
+<g id="column-1" aria-label="Repositories"><g transform="translate(284 78)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="1.5" width="10" height="12" rx="1"/><path d="M3 10.5h10M6 13.5v2l2-1 2 1v-2"/></g><text x="308" y="90" class="heading" style="font-size:14px">Repositories</text><text x="464" y="114" text-anchor="end" class="muted">Non-forks</text><text x="516" y="114" text-anchor="end" class="muted">All</text><g transform="translate(284 128)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="1.5" width="10" height="12" rx="1"/><path d="M3 10.5h10M6 13.5v2l2-1 2 1v-2"/></g><text x="308" y="140" class="muted">Repositories</text><text x="464" y="140" text-anchor="end" class="value">14</text><text x="516" y="140" text-anchor="end" class="value">17</text>
+<g transform="translate(284 150)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 1 2.1 4.3 4.8.7-3.5 3.4.8 4.8L8 12l-4.2 2.2.8-4.8L1.1 6l4.8-.7Z"/></g><text x="308" y="162" class="muted">Stars</text><text x="464" y="162" text-anchor="end" class="value">7</text><text x="516" y="162" text-anchor="end" class="value">7</text>
 <g transform="translate(284 172)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4" cy="3" r="1.5"/><circle cx="12" cy="3" r="1.5"/><circle cx="8" cy="13" r="1.5"/><path d="M4 4.5v2a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-2M8 8.5v3"/></g><text x="308" y="184" class="muted">Forks</text><text x="464" y="184" text-anchor="end" class="value">0</text><text x="516" y="184" text-anchor="end" class="value">0</text>
 <g transform="translate(284 194)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 8s2.5-4.5 7-4.5S15 8 15 8s-2.5 4.5-7 4.5S1 8 1 8Z"/><circle cx="8" cy="8" r="2"/></g><text x="308" y="206" class="muted">Watchers</text><text x="464" y="206" text-anchor="end" class="value">11</text><text x="516" y="206" text-anchor="end" class="value">11</text>
 <g transform="translate(284 216)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="1" stroke-dasharray="2 2"/><path d="M5 6h6M8 6v5"/></g><text x="308" y="228" class="muted">Templates</text><text x="464" y="228" text-anchor="end" class="value">1</text><text x="516" y="228" text-anchor="end" class="value">1</text>
 <g transform="translate(284 238)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h12v9H2zM1 2h14v3H1zM6 8h4"/></g><text x="308" y="250" class="muted">Archived</text><text x="464" y="250" text-anchor="end" class="value">0</text><text x="516" y="250" text-anchor="end" class="value">0</text></g>
-<g id="column-2" aria-label="Contributions"><g transform="translate(544 78)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 1v13h13M4 10l3-4 3 2 4-5"/></g><text x="568" y="90" class="heading" style="font-size:14px">Contributions</text><text x="776" y="114" text-anchor="end" class="muted">Past year</text><g transform="translate(544 128)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M1 8h4M11 8h4"/></g><text x="568" y="140" class="muted">Commits</text><text x="776" y="140" text-anchor="end" class="value">213</text>
+<g id="column-2" aria-label="Contributions"><g transform="translate(544 78)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 1v13h13M4 10l3-4 3 2 4-5"/></g><text x="568" y="90" class="heading" style="font-size:14px">Contributions</text><text x="776" y="114" text-anchor="end" class="muted">Past year</text><g transform="translate(544 128)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M1 8h4M11 8h4"/></g><text x="568" y="140" class="muted">Commits</text><text x="776" y="140" text-anchor="end" class="value">214</text>
 <g transform="translate(544 150)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4" cy="3" r="1.5"/><circle cx="4" cy="13" r="1.5"/><circle cx="12" cy="13" r="1.5"/><path d="M4 4.5v7M12 11.5V6a3 3 0 0 0-3-3H8m2-2L8 3l2 2"/></g><text x="568" y="162" class="muted">Pull requests</text><text x="776" y="162" text-anchor="end" class="value">9</text>
 <g transform="translate(544 172)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5v4M8 11h.01"/></g><text x="568" y="184" class="muted">Issues</text><text x="776" y="184" text-anchor="end" class="value">5</text>
 <g transform="translate(544 194)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2h12v9H7l-4 3v-3H2zM5 6l2 2 4-4"/></g><text x="568" y="206" class="muted">PR reviews</text><text x="776" y="206" text-anchor="end" class="value">0</text>
-<g transform="translate(544 216)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13H1V2h10v3M7 9h8M11 5v8M5 15h10"/></g><text x="568" y="228" class="muted">Contributed to</text><text x="776" y="228" text-anchor="end" class="value">6</text></g><path d="M24 272H776" stroke="#3d444d"/><g transform="translate(24 288)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 4-4 4 4 4M11 4l4 4-4 4M9 2 7 14"/></g><text x="48" y="300" class="heading" style="font-size:14px">Language distribution</text><text x="776" y="300" text-anchor="end" class="muted">By code size</text>
+<g transform="translate(544 216)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13H1V2h10v3M7 9h8M11 5v8M5 15h10"/></g><text x="568" y="228" class="muted">Contributed to</text><text x="776" y="228" text-anchor="end" class="value">7</text></g><path d="M24 272H776" stroke="#3d444d"/><g transform="translate(24 288)" fill="none" stroke="#e6edf3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 4-4 4 4 4M11 4l4 4-4 4M9 2 7 14"/></g><text x="48" y="300" class="heading" style="font-size:14px">Language distribution</text><text x="776" y="300" text-anchor="end" class="muted">By code size</text>
   <defs><clipPath id="language-bar"><rect x="24" y="316" width="752" height="10" rx="5"/></clipPath></defs>
-  <g clip-path="url(#language-bar)"><rect x="24.000" y="316" width="573.882" height="10" fill="#3178c6"/>
-<rect x="597.882" y="316" width="111.788" height="10" fill="#3572A5"/>
-<rect x="709.670" y="316" width="33.818" height="10" fill="#A97BFF"/>
-<rect x="743.488" y="316" width="21.798" height="10" fill="#663399"/>
-<rect x="765.286" y="316" width="6.558" height="10" fill="#f1e05a"/>
-<rect x="771.844" y="316" width="3.734" height="10" fill="#384d54"/>
-<rect x="775.578" y="316" width="0.422" height="10" fill="#427819"/></g>
+  <g clip-path="url(#language-bar)"><rect x="24.000" y="316" width="506.733" height="10" fill="#3178c6"/>
+<rect x="530.733" y="316" width="98.708" height="10" fill="#3572A5"/>
+<rect x="629.441" y="316" width="87.991" height="10" fill="#000080"/>
+<rect x="717.431" y="316" width="29.861" height="10" fill="#A97BFF"/>
+<rect x="747.292" y="316" width="19.248" height="10" fill="#663399"/>
+<rect x="766.540" y="316" width="5.790" height="10" fill="#f1e05a"/>
+<rect x="772.330" y="316" width="3.297" height="10" fill="#384d54"/>
+<rect x="775.627" y="316" width="0.373" height="10" fill="#9198a1"/></g>
   <circle cx="27" cy="346" r="3" fill="#3178c6"/>
       <svg x="37" y="338" width="120" height="16" viewBox="0 0 120 16"><text y="12">TypeScript</text></svg>
-      <text x="198" y="350" text-anchor="end" class="muted">76.3%</text>
+      <text x="198" y="350" text-anchor="end" class="muted">67.4%</text>
 <circle cx="219" cy="346" r="3" fill="#3572A5"/>
       <svg x="229" y="338" width="120" height="16" viewBox="0 0 120 16"><text y="12">Python</text></svg>
-      <text x="390" y="350" text-anchor="end" class="muted">14.9%</text>
-<circle cx="411" cy="346" r="3" fill="#A97BFF"/>
-      <svg x="421" y="338" width="120" height="16" viewBox="0 0 120 16"><text y="12">Kotlin</text></svg>
-      <text x="582" y="350" text-anchor="end" class="muted">4.5%</text>
-<circle cx="603" cy="346" r="3" fill="#663399"/>
-      <svg x="613" y="338" width="120" height="16" viewBox="0 0 120 16"><text y="12">CSS</text></svg>
-      <text x="774" y="350" text-anchor="end" class="muted">2.9%</text>
-<circle cx="27" cy="368" r="3" fill="#f1e05a"/>
-      <svg x="37" y="360" width="120" height="16" viewBox="0 0 120 16"><text y="12">JavaScript</text></svg>
-      <text x="198" y="372" text-anchor="end" class="muted">0.9%</text>
-<circle cx="219" cy="368" r="3" fill="#384d54"/>
-      <svg x="229" y="360" width="120" height="16" viewBox="0 0 120 16"><text y="12">Dockerfile</text></svg>
-      <text x="390" y="372" text-anchor="end" class="muted">0.5%</text>
-<circle cx="411" cy="368" r="3" fill="#427819"/>
-      <svg x="421" y="360" width="120" height="16" viewBox="0 0 120 16"><text y="12">Makefile</text></svg>
-      <text x="582" y="372" text-anchor="end" class="muted">0.1%</text>
+      <text x="390" y="350" text-anchor="end" class="muted">13.1%</text>
+<circle cx="411" cy="346" r="3" fill="#000080"/>
+      <svg x="421" y="338" width="120" height="16" viewBox="0 0 120 16"><text y="12">Lua</text></svg>
+      <text x="582" y="350" text-anchor="end" class="muted">11.7%</text>
+<circle cx="603" cy="346" r="3" fill="#A97BFF"/>
+      <svg x="613" y="338" width="120" height="16" viewBox="0 0 120 16"><text y="12">Kotlin</text></svg>
+      <text x="774" y="350" text-anchor="end" class="muted">4.0%</text>
+<circle cx="27" cy="368" r="3" fill="#663399"/>
+      <svg x="37" y="360" width="120" height="16" viewBox="0 0 120 16"><text y="12">CSS</text></svg>
+      <text x="198" y="372" text-anchor="end" class="muted">2.6%</text>
+<circle cx="219" cy="368" r="3" fill="#f1e05a"/>
+      <svg x="229" y="360" width="120" height="16" viewBox="0 0 120 16"><text y="12">JavaScript</text></svg>
+      <text x="390" y="372" text-anchor="end" class="muted">0.8%</text>
+<circle cx="411" cy="368" r="3" fill="#384d54"/>
+      <svg x="421" y="360" width="120" height="16" viewBox="0 0 120 16"><text y="12">Dockerfile</text></svg>
+      <text x="582" y="372" text-anchor="end" class="muted">0.4%</text>
+<circle cx="603" cy="368" r="3" fill="#9198a1"/>
+      <svg x="613" y="360" width="120" height="16" viewBox="0 0 120 16"><text y="12">Other</text></svg>
+      <text x="774" y="372" text-anchor="end" class="muted">0.0%</text>
 </svg>
